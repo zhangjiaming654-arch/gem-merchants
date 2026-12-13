@@ -1,0 +1,14 @@
+[package]
+name="gem"
+version="1.15.0"
+edition="2024"
+[lib]
+crate-type=["cdylib"]
+path="gem.rs"
+[profile.release]
+strip="symbols"
+[dependencies]
+expert={path="expert"}
+legend={path="legend"}
+odds={path="odds"}
+forecast={path="forecast"}

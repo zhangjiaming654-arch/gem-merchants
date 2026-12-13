@@ -1,0 +1,11 @@
+[configuration]
+entry_symbol = "gem_init"
+compatibility_minimum = "4.7"
+reloadable = false
+
+[libraries]
+windows.x86_64 = "res://ai/gem.dll"
+android.arm64 = "res://ai/libgem.so"
+
+[dependencies]
+android.arm64 = {"res://ai/libonnxruntime.so": ""}

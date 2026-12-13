@@ -1,0 +1,23 @@
+config_version=5
+
+[application]
+config/name="宝石商人 · 暮曜商会"
+config/version="1.15.0"
+run/max_fps=120
+config/icon="res://art/insignia.svg"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.036, 0.067, 0.061, 1)
